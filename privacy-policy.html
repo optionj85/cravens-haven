@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Craven's Haven</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    /* ── Tokens ── */
+    :root {
+      --bg:        #0d1117;
+      --surface:   #161b22;
+      --border:    #2a3040;
+      --gold:      #c9a84c;
+      --gold-dim:  #8a6f2e;
+      --text:      #cdd9e5;
+      --muted:     #768390;
+      --white:     #f0f6fc;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', sans-serif;
+      font-size: 15px;
+      line-height: 1.75;
+      min-height: 100vh;
+    }
+
+    /* ── Header ── */
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 2rem 0 1.5rem;
+      text-align: center;
+      background: linear-gradient(180deg, #1a2030 0%, var(--bg) 100%);
+    }
+
+    .crest {
+      font-size: 2.4rem;
+      margin-bottom: 0.5rem;
+      display: block;
+    }
+
+    header h1 {
+      font-family: 'Cinzel', serif;
+      font-size: 1.6rem;
+      color: var(--gold);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    header p.subtitle {
+      color: var(--muted);
+      font-size: 0.82rem;
+      margin-top: 0.3rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    /* ── Layout ── */
+    main {
+      max-width: 740px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem 5rem;
+    }
+
+    /* ── Effective date banner ── */
+    .effective {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--gold-dim);
+      border-radius: 6px;
+      padding: 0.75rem 1rem;
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-bottom: 2.5rem;
+    }
+
+    /* ── Sections ── */
+    section {
+      margin-bottom: 2.5rem;
+    }
+
+    section h2 {
+      font-family: 'Cinzel', serif;
+      font-size: 0.95rem;
+      color: var(--gold);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 0.75rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    section p {
+      color: var(--text);
+      margin-bottom: 0.75rem;
+    }
+
+    section ul {
+      padding-left: 1.4rem;
+      color: var(--text);
+    }
+
+    section ul li {
+      margin-bottom: 0.4rem;
+    }
+
+    /* ── Data table ── */
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 0.75rem;
+      font-size: 0.88rem;
+    }
+
+    .data-table th {
+      background: var(--surface);
+      color: var(--gold);
+      font-family: 'Cinzel', serif;
+      font-size: 0.78rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      text-align: left;
+      padding: 0.6rem 0.9rem;
+      border: 1px solid var(--border);
+    }
+
+    .data-table td {
+      padding: 0.6rem 0.9rem;
+      border: 1px solid var(--border);
+      color: var(--text);
+      vertical-align: top;
+    }
+
+    .data-table tr:nth-child(even) td {
+      background: #131820;
+    }
+
+    /* ── Footer ── */
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.8rem;
+    }
+
+    footer a {
+      color: var(--gold-dim);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: var(--gold);
+    }
+
+    a { color: var(--gold-dim); }
+    a:hover { color: var(--gold); }
+  </style>
+</head>
+<body>
+
+  <header>
+    <span class="crest">⚔️</span>
+    <h1>Craven's Haven</h1>
+    <p class="subtitle">Privacy Policy</p>
+  </header>
+
+  <main>
+    <div class="effective">
+      Effective date: 20 June 2026 &nbsp;·&nbsp; Applies to the Craven's Haven Discord Bot
+    </div>
+
+    <section>
+      <h2>1. Overview</h2>
+      <p>This Privacy Policy explains what data the Craven's Haven Discord bot ("the Bot") collects, why it collects it, and how it is stored and used. We are committed to handling your data with care and transparency.</p>
+    </section>
+
+    <section>
+      <h2>2. Data We Collect</h2>
+      <p>The Bot collects only the data required for its core functionality:</p>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Data</th>
+            <th>Purpose</th>
+            <th>Retained</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Discord User ID</td>
+            <td>Account linking, whitelist management</td>
+            <td>Until unlinked or removed</td>
+          </tr>
+          <tr>
+            <td>Discord Server (Guild) ID</td>
+            <td>Identifying which server the Bot serves</td>
+            <td>Until Bot is removed from server</td>
+          </tr>
+          <tr>
+            <td>Discord Username / Display Name</td>
+            <td>Chat bridge display</td>
+            <td>Not persistently stored</td>
+          </tr>
+          <tr>
+            <td>Minecraft Username / UUID</td>
+            <td>Account linking, whitelist management</td>
+            <td>Until unlinked or removed</td>
+          </tr>
+          <tr>
+            <td>Chat messages (bridged)</td>
+            <td>Relaying between Minecraft and Discord</td>
+            <td>Not stored — relayed in real time only</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>3. How We Use Your Data</h2>
+      <p>Collected data is used solely to operate the Bot's features:</p>
+      <ul>
+        <li>Linking your Discord account to your Minecraft account</li>
+        <li>Managing server whitelist entries</li>
+        <li>Displaying your name correctly in bridged chat messages</li>
+        <li>Sending server event notifications to the correct Discord channels</li>
+      </ul>
+      <p>Your data is never sold, shared with third parties, or used for advertising purposes.</p>
+    </section>
+
+    <section>
+      <h2>4. Data Storage</h2>
+      <p>Persistent data (linked account pairs, whitelist entries) is stored on a private server operated by Craven's Haven administrators. Access is restricted to server operators only. Data is not shared with external services beyond what is necessary to communicate with the Discord API and the Minecraft server.</p>
+    </section>
+
+    <section>
+      <h2>5. Third-Party Services</h2>
+      <p>The Bot interacts with the following third-party services:</p>
+      <ul>
+        <li><strong>Discord</strong> — subject to <a href="https://discord.com/privacy" target="_blank">Discord's Privacy Policy</a></li>
+        <li><strong>Mojang / Microsoft</strong> — Minecraft account UUID lookups are performed via the Mojang API, subject to <a href="https://privacy.microsoft.com/" target="_blank">Microsoft's Privacy Policy</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Your Rights</h2>
+      <p>You have the right to request:</p>
+      <ul>
+        <li>Access to what data we hold about you</li>
+        <li>Deletion of your data from our systems</li>
+        <li>Correction of any inaccurate data</li>
+      </ul>
+      <p>To exercise any of these rights, contact a server administrator via the Craven's Haven Discord server.</p>
+    </section>
+
+    <section>
+      <h2>7. Data Retention</h2>
+      <p>Linked account data is retained until you request its removal or the Bot is removed from the server. Transient data such as bridged chat messages is never written to persistent storage.</p>
+    </section>
+
+    <section>
+      <h2>8. Children's Privacy</h2>
+      <p>The Bot is not directed at children under 13. We do not knowingly collect data from users under 13. If you believe a user under 13 has submitted data, please contact us for removal.</p>
+    </section>
+
+    <section>
+      <h2>9. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time. The effective date at the top of this page will reflect the most recent revision. Continued use of the Bot constitutes acceptance of any updated policy.</p>
+    </section>
+
+    <section>
+      <h2>10. Contact</h2>
+      <p>For any privacy-related questions or data requests, please contact a server administrator via the Craven's Haven Discord server.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Craven's Haven &nbsp;·&nbsp; <a href="terms-of-service.html">Terms of Service</a></p>
+  </footer>
+
+</body>
+</html>
